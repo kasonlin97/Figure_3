@@ -1,0 +1,8 @@
+﻿Table 2: Combination of transcript functions across each breakpoint junction ,
+,Number
+Exon_exon,34
+Exon_intron,399
+Intron_intron,3978
+Exon_intergenic,114
+Intron_intergenic,2220
+Intergenic_intergenic,678
